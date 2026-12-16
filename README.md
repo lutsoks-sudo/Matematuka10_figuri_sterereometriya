@@ -1,0 +1,1 @@
+# Matematuka10_figuri_sterereometriya
