@@ -1,0 +1,109 @@
+<!DOCTYPE html><html lang="uk"><head><meta charset="utf-8"><title>Тест: Квадратична функція</title>
+<meta name="claude:search" content="Інтерактивний тест з 15 завдань з алгебри на тему «Квадратична функція» (§2). Перевірка відповідей, покрокові пояснення помилок, навігація, прогрес, статистика з діаграмою, збереження прогресу. Схожий на онлайн-тренажер ЗНО.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f4f7fb;--card:#fff;--tx:#1f2a44;--mut:#6b7794;--pr:#3b6fd4;--prl:#e6eefc;--ok:#1f9d55;--okl:#e3f6ea;--bad:#d64545;--badl:#fdeaea;--bd:#d9e1ef;--grid:#cfe3ee;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#121826;--card:#1b2436;--tx:#e8edf8;--mut:#9aa7c4;--pr:#7ea3f2;--prl:#243556;--ok:#4cc783;--okl:#173a2a;--bad:#ff7b7b;--badl:#44212a;--bd:#2f3b57;--grid:#2c3d52}}
+:root[data-theme=dark]{--bg:#121826;--card:#1b2436;--tx:#e8edf8;--mut:#9aa7c4;--pr:#7ea3f2;--prl:#243556;--ok:#4cc783;--okl:#173a2a;--bad:#ff7b7b;--badl:#44212a;--bd:#2f3b57;--grid:#2c3d52}
+*{box-sizing:border-box}html,body{height:auto}body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:860px;margin:0 auto;padding:16px}.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:20px;margin-bottom:14px}
+h1{font-size:26px;margin:0 0 6px}h2{font-size:20px;margin:0 0 10px}.mut{color:var(--mut)}
+button{font:inherit;cursor:pointer;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:12px;padding:12px 18px}
+button.p{background:var(--pr);color:#fff;border-color:var(--pr);font-weight:600}button:disabled{opacity:.45;cursor:not-allowed}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.bar{height:10px;background:var(--prl);border-radius:9px;overflow:hidden;margin:8px 0}.bar i{display:block;height:100%;background:var(--pr);transition:width .3s}
+.nav{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px}.nav button{padding:8px 0;font-weight:600}
+.nav .a{background:var(--prl);border-color:var(--pr)}.nav .c{background:var(--okl);border-color:var(--ok);color:var(--ok)}.nav .w2{background:var(--badl);border-color:var(--bad);color:var(--bad)}.nav .cur{outline:3px solid var(--pr);outline-offset:1px}
+.q{font-size:20px;margin:0 0 14px}.ops{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:600px){.ops{grid-template-columns:1fr}.q{font-size:18px}}
+.op{display:flex;gap:10px;align-items:center;text-align:left;min-height:56px}.op b{background:var(--prl);color:var(--pr);border-radius:8px;min-width:32px;height:32px;display:grid;place-items:center;flex:none}
+.op.sel{border:2px solid var(--pr);background:var(--prl)}.op.ok{border:2px solid var(--ok);background:var(--okl)}.op.bad{border:2px solid var(--bad);background:var(--badl)}
+.ops.g{grid-template-columns:1fr 1fr}.ops.g .op{flex-direction:column}.ops.g svg{width:100%;max-width:190px}
+svg .gg{stroke:var(--grid);stroke-width:.6}.ops.g svg{height:auto}svg .ga{stroke:var(--tx);stroke-width:1}svg .gc{stroke:#d33;fill:none;stroke-width:2}svg text{fill:var(--tx);font-size:7px}
+.fr{display:inline-flex;flex-direction:column;text-align:center;vertical-align:middle;margin:0 2px;font-size:.9em}.fr i{font-style:normal;border-bottom:1px solid currentColor;padding:0 3px}.dn{padding:0 3px}.rt{display:inline-block;white-space:nowrap}.ov{display:inline-block;border-top:1.5px solid currentColor;padding:0 3px;margin-left:1px;line-height:1.15}sup,sub{line-height:0;font-size:.7em}sup{vertical-align:.55em}sub{vertical-align:-.25em}
+.fb{border-radius:12px;padding:14px;margin-top:14px}.fb.ok{background:var(--okl);color:var(--ok)}.fb.bad{background:var(--badl)}.fb h3{margin:0 0 6px}.fb.bad h3{color:var(--bad)}.fb ol{margin:6px 0 0;padding-left:22px;color:var(--tx)}
+.mr{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}select{font:inherit;padding:8px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx)}
+.btns{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;margin-top:14px}
+.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}.st div{background:var(--prl);border-radius:12px;padding:12px;text-align:center}.st b{display:block;font-size:24px}
+.mod{position:fixed;inset:0;background:#0007;display:grid;place-items:center;z-index:9}.mod div{background:var(--card);border-radius:16px;padding:22px;max-width:380px;margin:16px}
+.it{border-left:4px solid var(--bd);padding:8px 12px;margin:8px 0}.it.ok{border-color:var(--ok)}.it.bad{border-color:var(--bad)}
+@media print{button,.nav,.noprint{display:none!important}body{background:#fff}}
+</style></head><body><div class="w" id="app"></div>
+<script>
+// ===== ДАНІ (завдання зі сторінок 108–110) =====
+const L=['А','Б','В','Г','Д'],fr=(a,b)=>`<span class=fr><i>${a}</i><span class=dn>${b}</span></span>`,rt=s=>`<span class=rt>√<span class=ov>${s}</span></span>`;
+let gid=0;
+function G(f,xr,yr){const W=160,[x0,x1]=xr,[y0,y1]=yr,X=x=>(x-x0)/(x1-x0)*W,Y=y=>W-(y-y0)/(y1-y0)*W,id='c'+gid++;let s=`<svg viewBox="-6 -6 172 172" width="190" height="190" style="display:block"><clipPath id=${id}><rect width="${W}" height="${W}"/></clipPath>`;
+for(let x=Math.ceil(x0);x<=x1;x++)s+=`<line class="gg" x1="${X(x)}" x2="${X(x)}" y1="0" y2="${W}"/>`;for(let y=Math.ceil(y0);y<=y1;y++)s+=`<line class="gg" y1="${Y(y)}" y2="${Y(y)}" x1="0" x2="${W}"/>`;
+s+=`<line class="ga" x1="${X(0)}" x2="${X(0)}" y1="0" y2="${W}"/><line class="ga" y1="${Y(0)}" y2="${Y(0)}" x1="0" x2="${W}"/>`;
+for(let x=Math.ceil(x0);x<=x1;x++)if(x)s+=`<text x=${X(x)-2} y=${Y(0)+8}>${x}</text>`;for(let y=Math.ceil(y0);y<=y1;y++)if(y)s+=`<text x=${X(0)+2} y=${Y(y)+2}>${y}</text>`;
+let d='';for(let i=0;i<=240;i++){const x=x0+(x1-x0)*i/240;d+=(i?'L':'M')+X(x).toFixed(1)+' '+Y(f(x)).toFixed(1)}
+return s+`<path class=gc clip-path="url(#${id})" d="${d}"/></svg>`}
+const T=[
+{q:'Чому дорівнює значення функції f(x) = 2x<sup>2</sup> − 1 у точці x<sub>0</sub> = −3?',o:['−19','−13','11','17'],ans:3,e:['Підставляємо x = −3: f(−3) = 2·(−3)<sup>2</sup> − 1.','Квадрат від’ємного числа додатний: (−3)<sup>2</sup> = 9, тому 2·9 = 18.','18 − 1 = 17. Відповідь Г.']},
+{q:'Серед наведених функцій укажіть квадратичну.',o:['y = 2x − 5','y = 2'+rt('x')+' − 5','y = 2x<sup>2</sup> − 5','y = '+fr(2,'x<sup>2</sup>')+' − 5'],ans:2,e:['Квадратична функція має вигляд y = ax<sup>2</sup> + bx + c, де a ≠ 0.','А — лінійна; Б містить √x; Г містить x у знаменнику.','В) y = 2x<sup>2</sup> − 5: a = 2, b = 0, c = −5 — квадратична.']},
+{q:'Областю визначення якої з функцій є проміжок (−∞; 6)?',o:['y = '+rt('6 + x'),'y = '+fr(1,rt('6 − x')),'y = '+fr(1,rt('6 + x')),'y = '+rt('6 − x')],ans:1,e:['Потрібно, щоб x < 6 (число 6 не входить у проміжок).','Для √(6 − x) умова 6 − x ≥ 0, тобто x ≤ 6 — це (−∞; 6]. Шість входить, тож Г не підходить.','Для 1/√(6 − x) корінь стоїть у знаменнику, тому 6 − x > 0, x < 6 — це (−∞; 6). Відповідь Б. Функції з 6 + x дають x > −6 або x ≥ −6.']},
+{q:'Графік функції y = −5x<sup>2</sup> − 2x + c перетинає вісь ординат у точці A(0; 4). Знайдіть значення c.',o:['8','4','−4','визначити неможливо'],ans:1,e:['Точка A(0; 4) лежить на графіку, тож її координати задовольняють рівняння.','Підставляємо x = 0, y = 4: 4 = −5·0 − 2·0 + c.','Отже c = 4.']},
+{q:'На якому з рисунків зображено графік функції y = −x<sup>2</sup> + 2?',g:1,o:[G(x=>x*x-2,[-4,4],[-3,5]),G(x=>x*x+2,[-4,4],[-3,5]),G(x=>-x*x-2,[-4,4],[-5,3]),G(x=>-x*x+2,[-4,4],[-5,3])],ans:3,e:['a = −1 < 0, тому гілки параболи напрямлені вниз (це виключає А і Б).','Доданок +2 піднімає вершину: вершина в точці (0; 2), а не (0; −2).','Гілки вниз і вершина (0; 2) — рисунок Г.']},
+{q:'Графік якої функції зображено на рисунку?',fig:G(x=>(x+1)**2,[-4,2],[-1,4]),o:['y = x<sup>2</sup> − 1','y = x<sup>2</sup> + 1','y = (x − 1)<sup>2</sup>','y = (x + 1)<sup>2</sup>'],ans:3,e:['Парабола дотикається осі x у точці x = −1: вершина (−1; 0), гілки вгору.','Графік y = (x − m)<sup>2</sup> має вершину (m; 0). Тут m = −1, тож y = (x − (−1))<sup>2</sup> = (x + 1)<sup>2</sup>.','Перевірка: при x = 0 маємо y = 1 — це відповідає малюнку.']},
+{q:'Укажіть координати вершини параболи y = 3(x − 4)<sup>2</sup> − 5.',o:['(4; 5)','(−4; 5)','(4; −5)','(−4; −5)'],ans:2,e:['Для y = a(x − m)<sup>2</sup> + n вершина має координати (m; n).','Тут m = 4 (знак у дужці протилежний!), n = −5.','Вершина (4; −5).']},
+{q:'На рисунку зображено графік функції y = f(x), визначеної на множині дійсних чисел. Користуючись рисунком, укажіть проміжок спадання функції.',fig:G(x=>0.086*(x+4)*(x-0.5)*(x-5),[-5,6],[-4,4]),o:['[−4; 1]','[−3; 3]','[−2; 3]','[−3; 1]'],ans:2,e:['Функція спадає там, де графік іде вниз, якщо рухатись зліва направо.','Спочатку графік зростає до точки максимуму (приблизно x = −2), потім спадає до точки мінімуму (x = 3), далі знову зростає.','Проміжок спадання: [−2; 3].']},
+{q:'Знайдіть абсцису вершини параболи y = 2x<sup>2</sup> − 12x + 3.',o:['6','−6','3','−3'],ans:2,e:['Абсциса вершини: x<sub>0</sub> = −b/(2a). Тут a = 2, b = −12.','x<sub>0</sub> = −(−12)/(2·2) = 12/4 = 3.']},
+{q:'Вершина якої з парабол належить осі абсцис?',o:['y = x<sup>2</sup> − 6','y = x<sup>2</sup> − 6x','y = (x − 6)<sup>2</sup>','y = (x − 6)<sup>2</sup> + 2'],ans:2,e:['Вершина лежить на осі абсцис, коли її ордината дорівнює 0.','y = (x − 6)<sup>2</sup>: вершина (6; 0) — підходить.','А: вершина (0; −6). Б: x<sup>2</sup> − 6x = (x − 3)<sup>2</sup> − 9, вершина (3; −9). Г: вершина (6; 2).']},
+{q:'На рисунку зображено графік функції y = −x<sup>2</sup> + 2x + 4. Користуючись рисунком, знайдіть область значень функції.',fig:G(x=>-x*x+2*x+4,[-3,4],[-2,6]),o:['(−∞; +∞)','(−∞; 1]','[1; +∞)','(−∞; 5]'],ans:3,e:['a = −1 < 0: гілки вниз, тож функція має найбільше значення в вершині.','x<sub>0</sub> = −2/(2·(−1)) = 1; y<sub>0</sub> = −1 + 2 + 4 = 5.','Усі значення не більші за 5: E(y) = (−∞; 5].']},
+{q:'Знайдіть нулі функції y = 2x<sup>2</sup> + x − 6.',o:['1,5; −2','−1,5; 2','1,5; 2','−1,5; −2'],ans:0,e:['Нулі функції — розв’язки рівняння 2x<sup>2</sup> + x − 6 = 0.','D = 1<sup>2</sup> − 4·2·(−6) = 1 + 48 = 49, √D = 7.','x = (−1 ± 7)/4: x<sub>1</sub> = 6/4 = 1,5; x<sub>2</sub> = −8/4 = −2.']},
+{q:'На рисунку зображено графік квадратичної функції y = ax<sup>2</sup> + bx + c. Укажіть правильне твердження, якщо D — дискримінант квадратного тричлена ax<sup>2</sup> + bx + c.',fig:G(x=>0.6*(x-2)**2+0.8,[-1,5],[-1,5]),o:['b > 0, D > 0','b > 0, D < 0','b < 0, D < 0','b > 0, D = 0'],ans:2,e:['Графік не має спільних точок з віссю x, тому D < 0 (це виключає А і Г).','Гілки вгору, отже a > 0. Вершина правіше від осі y: x<sub>0</sub> = −b/(2a) > 0, звідси b < 0.','Правильне твердження: b < 0, D < 0 (В).']},
+{q:'При якому значенні a найменше значення функції y = 3x<sup>2</sup> − 6x + a дорівнює 4?',o:['7','4','−5','8'],ans:0,e:['a = 3 > 0, тож найменше значення функція має у вершині: x<sub>0</sub> = 6/(2·3) = 1.','y(1) = 3·1 − 6 + a = a − 3.','a − 3 = 4, тому a = 7.']},
+{m:1,q:'Установіть відповідність між функцією (1–3) та її проміжком зростання (А–Д).',rows:['y = x<sup>2</sup> + 4x + 1','y = 8x<sup>2</sup> + 48x + 5','y = 28x − 7x<sup>2</sup>'],o:['[−2; +∞)','[−3; +∞)','(−∞; −2]','[2; +∞)','(−∞; 2]'],ans:[0,1,4],e:['Якщо a > 0, функція зростає на [x<sub>0</sub>; +∞); якщо a < 0 — на (−∞; x<sub>0</sub>], де x<sub>0</sub> = −b/(2a).','1) x<sub>0</sub> = −4/2 = −2, a = 1 > 0 → [−2; +∞) — А.','2) x<sub>0</sub> = −48/16 = −3, a = 8 > 0 → [−3; +∞) — Б.','3) y = −7x<sup>2</sup> + 28x: x<sub>0</sub> = −28/(−14) = 2, a < 0 → (−∞; 2] — Д.']}
+];
+// ===== ЛОГІКА (без UI) =====
+const Engine={key:'qf-test-v1',s:null,
+ reset(){this.s={cur:0,ans:{},chk:{},t0:Date.now(),done:false,dur:0,started:false};this.save()},
+ load(){try{this.s=JSON.parse(localStorage.getItem(this.key))}catch(e){this.s=null}if(!this.s||typeof this.s.cur!=='number')this.reset()},
+ save(){try{localStorage.setItem(this.key,JSON.stringify(this.s))}catch(e){}},
+ has(i){const a=this.s.ans[i];return T[i].m?Array.isArray(a)&&a.length===3&&a.every(v=>v!=null&&v!==''):a!=null},
+ ok(i){const a=this.s.ans[i];if(!this.has(i))return false;return T[i].m?T[i].ans.every((v,k)=>+a[k]===v):a===T[i].ans},
+ txt(i,a){const t=T[i];if(a==null)return '—';return t.m?t.ans.map((_,k)=>(k+1)+'–'+(a[k]==null||a[k]===''?'?':L[a[k]])).join(', '):L[a]+') '+(t.g?'(графік '+L[a]+')':t.o[a])},
+ right(i){return this.txt(i,T[i].ans)},
+ finish(){T.forEach((_,i)=>this.s.chk[i]=true);this.s.done=true;this.s.dur=Date.now()-this.s.t0;this.save()},
+ stats(){const c=T.filter((_,i)=>this.ok(i)).length,n=T.length;return{n,c,w:n-c,pct:Math.round(c/n*100),pts:Math.round(c/n*12),un:T.filter((_,i)=>!this.has(i)).length}}};
+// ===== ІНТЕРФЕЙС =====
+const $=document.getElementById('app'),E=Engine;let modal=false;
+const fmt=ms=>{const s=Math.floor(ms/1000);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
+const strip=h=>h.replace(/<[^>]+>/g,'');
+function go(i){E.s.cur=i;E.save();render()}
+function pick(k){const i=E.s.cur;if(E.s.chk[i])return;E.s.ans[i]=k;E.save();render()}
+function pm(r,v){const i=E.s.cur;if(E.s.chk[i])return;const a=E.s.ans[i]||[null,null,null];a[r]=v===''?null:+v;E.s.ans[i]=a;E.save();render()}
+function check(){const i=E.s.cur;if(!E.has(i)){alert0();return}E.s.chk[i]=true;E.save();render()}
+let msg='';function alert0(){msg='Спочатку оберіть відповідь.';render();msg=''}
+function start(){E.s.started=true;E.s.t0=Date.now();E.save();render()}
+function retry(){E.reset();modal=false;render()}
+function ask(v){modal=v;render()}
+function fin(){modal=false;E.finish();render()}
+function review(){E.s.review=true;E.s.cur=0;E.save();render()}
+function back(){E.s.review=false;E.save();render()}
+function print_(){try{window.print()}catch(e){}document.getElementById('hint').textContent='Якщо вікно друку не відкрилось, скористайтесь Export → PDF у вікні артефакту.'}
+function render(){const s=E.s;
+ if(!s.started){$.innerHTML=`<div class=card><h1>Тест «Квадратична функція»</h1><p class=mut>§ 2. Завдання № 2 «Перевірте себе» в тестовій формі. ${T.length} завдань: 14 з одним правильним варіантом і 1 на встановлення відповідності. Після кожної відповіді ви отримаєте перевірку та покрокове пояснення.</p><div class=btns><button class=p onclick=start()>Почати тест</button></div></div>`;return}
+ if(s.done&&!s.review){result();return}
+ const i=s.cur,t=T[i],ch=!!s.chk[i],ans=s.ans[i],done=Object.keys(s.chk).filter(k=>s.ans[k]!=null&&s.chk[k]).length,answered=T.filter((_,k)=>E.has(k)).length;
+ let body='';
+ if(t.m){body=t.rows.map((r,k)=>`<div class=mr><b>${k+1})</b><span>${r}</span><select ${ch?'disabled':''} onchange="pm(${k},this.value)"><option value="">— оберіть —</option>${L.map((l,j)=>`<option value=${j} ${ans&&ans[k]===j?'selected':''}>${l}</option>`).join('')}</select></div>`).join('')+`<p class=mut>Проміжки зростання:</p><div>${t.o.map((o,j)=>`<div>${L[j]}) ${o}</div>`).join('')}</div>`}
+ else body=`<div class="ops ${t.g?'g':''}">${t.o.map((o,k)=>{let c='';if(ch){if(k===t.ans)c='ok';else if(k===ans)c='bad'}else if(k===ans)c='sel';return `<button class="op ${c}" onclick=pick(${k}) ${ch?'disabled':''}><b>${L[k]}</b><span>${o}</span></button>`}).join('')}</div>`;
+ let fb='';if(ch){const ok=E.ok(i);fb=ok?`<div class="fb ok"><h3>✔ Правильно!</h3></div>`:`<div class="fb bad"><h3>✘ Неправильно</h3><p>${E.has(i)?'Ваша відповідь':'Відповіді не було'}${E.has(i)?': <b>'+E.txt(i,ans)+'</b>':''}. Правильна відповідь: <b>${E.right(i)}</b></p><b>Розв’язання:</b><ol>${t.e.map(x=>`<li>${x}</li>`).join('')}</ol></div>`}
+ $.innerHTML=`<div class=card><div class=top><b>Завдання ${i+1} із ${T.length}</b><span class=mut>Відповіді: ${answered}/${T.length}${s.review?' · перегляд':''}</span></div><div class=bar><i style="width:${Math.round(answered/T.length*100)}%"></i></div>
+ <div class=nav>${T.map((_,k)=>{let c=s.chk[k]?(E.ok(k)?'c':'w2'):E.has(k)?'a':'';return `<button class="${c} ${k===i?'cur':''}" onclick=go(${k})>${k+1}</button>`}).join('')}</div></div>
+ <div class=card><p class=q>${i+1}. ${t.q}</p>${t.fig?`<div style="max-width:260px;margin:0 0 12px">${t.fig}</div>`:''}${body}${msg?`<p style="color:var(--bad)">${msg}</p>`:''}${fb}
+ <div class=btns><button onclick=go(${i-1}) ${i?'':'disabled'}>← Попереднє завдання</button>${s.review?`<button class=p onclick=back()>До результатів</button>`:ch?'':`<button class=p onclick=check()>Перевірити</button>`}<button onclick=go(${i+1}) ${i<T.length-1?'':'disabled'}>Наступне завдання →</button></div></div>
+ ${s.review?'':`<div class=btns><span></span><button onclick=ask(true)>Завершити тест</button></div>`}
+ ${modal?`<div class=mod><div><h2>Завершити тест?</h2><p>Відповіли на ${answered} із ${T.length} завдань. Після завершення відповіді змінити не можна${answered<T.length?'; завдання без відповіді вважатимуться помилковими':''}.</p><div class=btns><button onclick=ask(false)>Повернутися</button><button class=p onclick=fin()>Так, завершити</button></div></div></div>`:''}`}
+function result(){const st=E.stats(),C=2*Math.PI*52,gl=C*st.c/st.n,s=E.s;
+ const li=(f)=>T.map((t,i)=>f(i)?i:-1).filter(i=>i>=0);
+ const good=li(i=>E.ok(i)),bad=li(i=>!E.ok(i));
+ $.innerHTML=`<div class=card><h1>Результати тесту</h1><div class=top style="gap:20px;justify-content:center"><svg width=150 height=150 viewBox="0 0 150 150"><circle cx=75 cy=75 r=52 fill=none stroke="var(--bad)" stroke-width=22 /><circle cx=75 cy=75 r=52 fill=none stroke="var(--ok)" stroke-width=22 stroke-dasharray="${gl} ${C}" transform="rotate(-90 75 75)"/><text x=75 y=82 text-anchor=middle style="font-size:24px;font-weight:700">${st.pct}%</text></svg>
+ <div><div style="color:var(--ok)">■ Правильно: <b>${st.c}</b></div><div style="color:var(--bad)">■ Неправильно: <b>${st.w}</b>${st.un?` (без відповіді: ${st.un})`:''}</div></div></div>
+ <div class=st style="margin-top:14px"><div><b>${st.n}</b>завдань</div><div><b>${st.c}</b>правильних</div><div><b>${st.w}</b>помилок</div><div><b>${st.pct}%</b>успішність</div><div><b>${st.pts}/12</b>балів</div><div><b>${fmt(s.dur)}</b>час</div></div></div>
+ <div class=card><h2>✔ Виконано правильно</h2>${good.length?good.map(i=>`<div class="it ok">№${i+1}: ${E.right(i)}</div>`).join(''):'<p class=mut>Немає.</p>'}</div>
+ <div class=card><h2>✘ Помилки та пояснення</h2>${bad.length?bad.map(i=>`<div class="it bad"><b>№${i+1}.</b> ${T[i].q}<br>Ваша відповідь: ${E.has(i)?E.txt(i,s.ans[i]):'немає'}<br>Правильна відповідь: <b>${E.right(i)}</b><ol>${T[i].e.map(x=>`<li>${x}</li>`).join('')}</ol></div>`).join(''):'<p>Помилок немає — відмінно!</p>'}</div>
+ <div class="btns noprint"><button onclick=review()>Переглянути всі відповіді</button><button onclick=print_()>Завантажити PDF</button><button class=p onclick=retry()>Пройти тест ще раз</button></div><p class="mut noprint" id=hint></p>`}
+E.load();render();
+</script></body></html>
